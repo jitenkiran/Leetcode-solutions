@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 11 | 2 | 0 | 13 |
+| 12 | 2 | 0 | 14 |
 <!-- stats:end -->
 
 ## Problems
@@ -22,6 +22,7 @@ My solutions to LeetCode problems.
 | 0242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table, String, Sorting | [Python](Easy/0242-valid-anagram/solution.py) |
 | 0258 | [Add Digits](https://leetcode.com/problems/add-digits/) | Easy | Math, Simulation, Number Theory | [Python](Easy/0258-add-digits/solution.py) |
 | 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Array, Two Pointers | [Python](Easy/0283-move-zeroes/solution.py) |
+| 0387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Hash Table, String, Queue, Counting | [Python](Easy/0387-first-unique-character-in-a-string/solution.py) |
 | 0867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | Array, Matrix, Simulation | [Python](Easy/0867-transpose-matrix/solution.py) |
 | 1281 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy | Math | [Python3](Easy/1281-subtract-the-product-and-sum-of-digits-of-an-integer/solution.py) |
 | 1572 | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | Easy | Array, Matrix | [Python](Easy/1572-matrix-diagonal-sum/solution.py) |
