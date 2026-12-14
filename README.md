@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 12 | 4 | 0 | 16 |
+| 12 | 5 | 0 | 17 |
 <!-- stats:end -->
 
 ## Problems
@@ -13,6 +13,7 @@ My solutions to LeetCode problems.
 <!-- problems:start -->
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
+| 0048 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | Array, Math, Matrix | [Python](Medium/0048-rotate-image/solution.py) |
 | 0050 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Math, Recursion | [Python](Medium/0050-powx-n/solution.py) |
 | 0054 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Array, Matrix, Simulation | [Python](Medium/0054-spiral-matrix/solution.py) |
 | 0118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | Array, Dynamic Programming | [Python](Easy/0118-pascals-triangle/solution.py) |
